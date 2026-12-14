@@ -1,0 +1,268 @@
+/* ==========================================================================
+   FOODZORO USP PAGE (3 FRAMED POSTER TILES + ONE HEADING)
+   ========================================================================== */
+
+.usp-page-wrapper {
+  max-width: 1280px;
+  margin: 1.8rem auto 4.2rem;
+  padding: 0 1.25rem;
+}
+
+.usp-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  margin-bottom: 2.5rem;
+}
+
+.usp-poster-tile {
+  position: relative;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #FFFDF8;
+  border: 3px solid #18181B;
+  box-shadow: 0 8px 0 #18181B;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+
+.usp-poster-tile:hover {
+  transform: translateY(-6px);
+}
+
+.usp-poster-tile.red-tile {
+  background: #FFF9F8;
+  border-color: #C81E1E;
+  box-shadow: 0 8px 0 #C81E1E;
+}
+
+.usp-poster-tile.dark-tile {
+  background: #FFFDF8;
+  border-color: #18181B;
+  box-shadow: 0 8px 0 #18181B;
+}
+
+.usp-poster-tile.orange-tile {
+  background: #FFF9F3;
+  border-color: #D95D1E;
+  box-shadow: 0 8px 0 #D95D1E;
+}
+
+.usp-tile-top {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: #FFFFFF;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+}
+
+.usp-top-metric {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-size: 0.68rem;
+  letter-spacing: 0.4px;
+}
+
+.usp-poster-tile.red-tile .usp-tile-top { background: #C81E1E; }
+.usp-poster-tile.dark-tile .usp-tile-top { background: #18181B; color: #FFB703; }
+.usp-poster-tile.dark-tile .usp-top-metric { background: rgba(255, 183, 3, 0.18); color: #FFFFFF; }
+.usp-poster-tile.orange-tile .usp-tile-top { background: #D95D1E; }
+
+.usp-tile-inner {
+  padding: 1.35rem 1.3rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+  flex-grow: 1;
+}
+
+.usp-tile-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.usp-tile-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  border: 2.5px solid #18181B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+  box-shadow: 0 3px 0 #18181B;
+}
+
+.usp-poster-tile.red-tile .usp-tile-icon { background: #FEE2E2; color: #C81E1E; }
+.usp-poster-tile.dark-tile .usp-tile-icon { background: #FEF3C7; color: #18181B; }
+.usp-poster-tile.orange-tile .usp-tile-icon { background: #FFEDD5; color: #D95D1E; }
+
+.usp-tile-title {
+  font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #18181B;
+  line-height: 1.18;
+  margin-bottom: 0.25rem;
+}
+
+.usp-tile-hook {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #475569;
+  line-height: 1.35;
+}
+
+.usp-pointer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex-grow: 1;
+}
+
+.usp-point-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #FFFFFF;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 0.62rem 0.78rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.32;
+}
+
+.usp-point-item strong {
+  color: #18181B;
+  font-weight: 800;
+}
+
+.usp-point-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+.usp-poster-tile.red-tile .usp-point-item { border-color: #FECACA; }
+.usp-poster-tile.red-tile .usp-point-dot { background: #FEE2E2; color: #C81E1E; }
+
+.usp-poster-tile.dark-tile .usp-point-item { border-color: #CBD5E1; }
+.usp-poster-tile.dark-tile .usp-point-dot { background: #18181B; color: #FFB703; }
+
+.usp-poster-tile.orange-tile .usp-point-item { border-color: #FED7AA; }
+.usp-poster-tile.orange-tile .usp-point-dot { background: #FFEDD5; color: #D95D1E; }
+
+.usp-tile-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: #FFFFFF;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.usp-tile-link:hover {
+  transform: translateY(-2px);
+}
+
+.usp-poster-tile.red-tile .usp-tile-link { background: #C81E1E; }
+.usp-poster-tile.dark-tile .usp-tile-link { background: #18181B; color: #FFB703; }
+.usp-poster-tile.orange-tile .usp-tile-link { background: #D95D1E; }
+
+/* Bottom Trial Callout */
+.usp-bottom-cta {
+  max-width: 880px;
+  margin: 0 auto;
+  background: #FFFDF8;
+  border: 3px solid #18181B;
+  border-radius: 22px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.usp-bottom-cta h2 {
+  font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #18181B;
+  margin-bottom: 0.4rem;
+}
+
+.usp-bottom-cta p {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 1.2rem;
+}
+
+.usp-cta-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 992px) {
+  .usp-three-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .usp-page-wrapper {
+    padding: 0 1rem;
+    margin: 1.2rem auto 3rem;
+  }
+  .usp-tile-top {
+    padding: 9px 12px;
+    font-size: 0.7rem;
+  }
+  .usp-tile-inner {
+    padding: 1.2rem 1.05rem 1.3rem;
+  }
+  .usp-tile-title {
+    font-size: 1.2rem;
+  }
+  .usp-point-item {
+    font-size: 0.82rem;
+    padding: 0.56rem 0.7rem;
+  }
+  .usp-cta-actions {
+    flex-direction: column;
+  }
+  .usp-cta-actions a {
+    width: 100%;
+    justify-content: center;
+  }
+}
