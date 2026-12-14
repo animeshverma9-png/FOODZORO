@@ -1,0 +1,925 @@
+:root {
+  --saver-dark: #2B2B2B;
+  --saver-bg: #F8F6F2;
+  --flex-red: #C81E1E;
+  --flex-bg: #FFF9F8;
+  --fuel-orange: #D95D1E;
+  --fuel-bg: #FFF9F3;
+  --poster-cream: #FFFDF8;
+  --usp-border: #DFCDAE;
+  --text-ink: #18181B;
+  --text-sub: #475569;
+  --transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dinner-plan-wrapper {
+  max-width: 1280px;
+  margin: 1.5rem auto 4rem;
+  padding: 0 1.25rem;
+}
+
+/* ==========================================================================
+   POSTER HEADER & "THE ZORO WAY" USP BOX
+   ========================================================================== */
+.poster-header-section {
+  text-align: center;
+  margin-bottom: 2.6rem;
+}
+
+.poster-brand-emblem {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.poster-logo-text {
+  font-size: 2.4rem !important;
+  line-height: 1;
+}
+
+.poster-sub-motto {
+  font-family: 'Permanent Marker', cursive, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #C81E1E;
+  letter-spacing: 1.5px;
+  margin-top: 2px;
+}
+
+.poster-main-heading {
+  font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  font-size: 2.85rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: -0.8px;
+  line-height: 1.12;
+  margin-bottom: 0.45rem;
+  text-transform: uppercase;
+}
+
+.poster-tagline {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 1.85rem;
+}
+
+/* "THE ZORO WAY" USP Container */
+.zoro-way-usp-box {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  background: rgba(255, 253, 248, 0.92);
+  border: 2px solid var(--usp-border);
+  border-radius: 22px;
+  padding: 1.65rem 1.5rem 1.25rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.usp-box-title {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FFF9F3;
+  padding: 0 16px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.usp-items-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.usp-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.usp-circle-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2.5px solid #1E293B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  background: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.usp-circle-icon.calendar {
+  color: #DC2626;
+}
+
+.usp-circle-icon.feather {
+  color: #0284C7;
+}
+
+.usp-circle-icon.leaf {
+  color: #16A34A;
+  background: #DCFCE7;
+}
+
+.usp-label {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  line-height: 1.25;
+}
+
+/* ==========================================================================
+   3 CREATIVE MEAL-PASS DINNER CARDS (VISUAL BENTO + TICKET DESIGN)
+   ========================================================================== */
+.poster-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  align-items: stretch;
+  margin-top: 1.1rem;
+  margin-bottom: 2.8rem;
+}
+
+.poster-plan-card {
+  position: relative;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+
+.poster-plan-card:hover {
+  transform: translateY(-7px);
+}
+
+/* Elevated Center Featured Card */
+.poster-plan-card.featured-plan {
+  transform: translateY(-8px);
+}
+
+.poster-plan-card.featured-plan:hover {
+  transform: translateY(-13px);
+}
+
+/* Cute Peeking Common Zoro Stamp on Featured Card */
+.flex-mascot-stamp {
+  position: absolute;
+  top: -34px;
+  right: 16px;
+  width: 60px;
+  height: 60px;
+  z-index: 6;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 8px rgba(24, 24, 27, 0.2));
+  animation: zoroFlexBob 3.2s ease-in-out infinite;
+}
+
+.flex-mascot-stamp img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@keyframes zoroFlexBob {
+  0%, 100% { transform: translateY(0) rotate(3deg); }
+  50% { transform: translateY(-5px) rotate(-3deg); }
+}
+
+/* Saver Theme */
+.poster-plan-card.saver-theme {
+  background: #FFFDF8;
+  border: 3px solid #18181B;
+  box-shadow: 0 9px 0 #18181B;
+}
+
+/* Flex Theme */
+.poster-plan-card.flex-theme {
+  background: linear-gradient(180deg, #FFF5F5 0%, #FFFDF9 55%);
+  border: 3.5px solid #C81E1E;
+  box-shadow: 0 11px 0 #C81E1E, 0 20px 36px rgba(200, 30, 30, 0.14);
+}
+
+/* Fuel Theme */
+.poster-plan-card.fuel-theme {
+  background: #FFF9F3;
+  border: 3px solid #D95D1E;
+  box-shadow: 0 9px 0 #D95D1E;
+}
+
+/* Top Colored Header Tab */
+.plan-top-tab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: #FFFFFF;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  padding: 11px 16px;
+  text-transform: uppercase;
+  border-radius: 20px 20px 0 0;
+}
+
+.plan-top-pill {
+  background: rgba(255, 255, 255, 0.22);
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  letter-spacing: 0.3px;
+}
+
+.plan-top-pill.offer {
+  background: #FFB703;
+  color: #18181B;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  animation: offerPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes offerPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.saver-tab { background: #18181B; color: #FFB703; }
+.saver-tab .plan-top-pill { color: #FFFFFF; }
+.flex-tab { background: #C81E1E; padding-right: 78px; }
+.fuel-tab { background: #D95D1E; }
+
+.plan-card-inner {
+  padding: 1.25rem 1.3rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  flex-grow: 1;
+}
+
+.plan-header-block {
+  text-align: center;
+}
+
+.plan-audience-kicker {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #475569;
+  background: #F1F5F9;
+  padding: 3px 10px;
+  border-radius: 50px;
+  margin-bottom: 0.45rem;
+}
+
+.plan-audience-kicker.red {
+  background: #FEE2E2;
+  color: #B91C1C;
+}
+
+.plan-audience-kicker.orange {
+  background: #FFEDD5;
+  color: #C2410C;
+}
+
+.plan-title {
+  font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: -0.6px;
+  line-height: 1.08;
+  margin-bottom: 0.35rem;
+}
+
+.plan-price-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.55rem;
+}
+
+.plan-old-price {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #94A3B8;
+  text-decoration: line-through;
+  text-decoration-thickness: 2.5px;
+  text-decoration-color: #C81E1E;
+}
+
+.plan-amount {
+  font-size: 2.35rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.plan-cycle {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.plan-validity-chips {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.plan-validity-chips span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  color: #18181B;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 50px;
+}
+
+.plan-validity-chips.red span { border-color: #FECACA; }
+.plan-validity-chips.red i { color: #C81E1E; }
+.plan-validity-chips.orange span { border-color: #FED7AA; }
+.plan-validity-chips.orange i { color: #D95D1E; }
+
+/* Perforated Meal-Pass Divider with Ticket Side Notches */
+.ticket-perforation {
+  position: relative;
+  height: 2px;
+  border-top: 2px dashed #CBD5E1;
+  margin: 0.1rem -1.3rem;
+}
+
+.flex-theme .ticket-perforation { border-top-color: #FCA5A5; }
+.fuel-theme .ticket-perforation { border-top-color: #FDBA74; }
+
+.ticket-perforation::before,
+.ticket-perforation::after {
+  content: '';
+  position: absolute;
+  top: -10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #FFF9F3;
+  border: 2.5px solid #18181B;
+}
+
+.ticket-perforation::before { left: -11px; }
+.ticket-perforation::after { right: -11px; }
+
+.flex-theme .ticket-perforation::before,
+.flex-theme .ticket-perforation::after { border-color: #C81E1E; }
+
+.fuel-theme .ticket-perforation::before,
+.fuel-theme .ticket-perforation::after { border-color: #D95D1E; }
+
+/* Visual Bento Meal Showcase */
+.meal-bento-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #334155;
+  margin-bottom: -0.35rem;
+}
+
+.meal-bento-label.red { color: #B91C1C; }
+.meal-bento-label.orange { color: #C2410C; }
+
+.bento-split-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.bento-mini-box {
+  background: #FFFFFF;
+  border: 2px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 0.7rem 0.55rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  transition: transform 0.2s ease;
+}
+
+.bento-split-two.orange .bento-mini-box {
+  border-color: #FED7AA;
+}
+
+.bento-mini-box:hover {
+  transform: translateY(-2px);
+}
+
+.bento-day-badge {
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  padding: 2px 8px;
+  border-radius: 50px;
+}
+
+.bento-day-badge.dark { background: #18181B; color: #FFB703; }
+.bento-day-badge.orange { background: #FFEDD5; color: #C2410C; }
+
+.bento-emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 32px;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.bento-plus {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #64748B;
+}
+
+.emoji-3d-img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: inline-block;
+  filter: drop-shadow(0 3px 5px rgba(15, 23, 42, 0.14));
+  transition: transform 0.2s ease;
+}
+
+.emoji-3d-img.sm {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+.bento-mini-box:hover .emoji-3d-img,
+.bento-quad-item:hover .emoji-3d-img {
+  transform: scale(1.12);
+}
+
+.bento-mini-box strong {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #18181B;
+  line-height: 1.22;
+}
+
+/* 2x2 Complete Thali Grid for Zoro Flex */
+.bento-thali-quad {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.bento-quad-item {
+  background: #FFFFFF;
+  border: 2px solid #FECACA;
+  border-radius: 13px;
+  padding: 0.55rem 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  color: #18181B;
+}
+
+.bento-quad-item .bento-emoji {
+  font-size: 1.15rem;
+}
+
+.bento-quad-item strong {
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Clear 2-Line Highlights */
+.plan-clear-highlights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex-grow: 1;
+}
+
+.plan-clear-highlights li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #FFFFFF;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 11px;
+  padding: 0.52rem 0.72rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.28;
+}
+
+.plan-clear-highlights li strong {
+  color: #18181B;
+  font-weight: 800;
+}
+
+.plan-clear-highlights i { color: #18181B; flex-shrink: 0; }
+.plan-clear-highlights.red li { border-color: #FECACA; }
+.plan-clear-highlights.red i { color: #16A34A; }
+.plan-clear-highlights.orange li { border-color: #FED7AA; }
+.plan-clear-highlights.orange i { color: #D95D1E; }
+
+/* Select Plan CTA Button */
+.btn-choose-plan {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border: none;
+  border-radius: 50px;
+  padding: 0.92rem 1.4rem;
+  font-family: inherit;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  transition: var(--transition);
+  margin-top: auto;
+}
+
+.saver-btn {
+  background: #18181B;
+  color: #FFB703;
+  box-shadow: 0 6px 16px rgba(24, 24, 27, 0.22);
+}
+
+.saver-btn:hover {
+  background: #09090B;
+  transform: translateY(-2px);
+}
+
+.flex-btn {
+  background: linear-gradient(135deg, #DC2626 0%, #B91C1C 100%);
+  box-shadow: 0 8px 20px rgba(200, 30, 30, 0.32);
+}
+
+.flex-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  animation: ctaShine 3.6s ease-in-out infinite;
+}
+
+@keyframes ctaShine {
+  0%, 60% { left: -120%; }
+  100% { left: 160%; }
+}
+
+.flex-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(200, 30, 30, 0.44);
+}
+
+.fuel-btn {
+  background: linear-gradient(135deg, #EA580C 0%, #D95D1E 100%);
+  box-shadow: 0 8px 20px rgba(217, 93, 30, 0.28);
+}
+
+.fuel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(217, 93, 30, 0.38);
+}
+
+/* ==========================================================================
+   DELIVERY SLOT CALLOUT BAR
+   ========================================================================== */
+.delivery-slot-showcase {
+  max-width: 820px;
+  margin: 0 auto;
+  background: rgba(255, 253, 248, 0.95);
+  border: 2px solid var(--usp-border);
+  border-radius: 22px;
+  padding: 1.5rem 1.75rem 1.35rem;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+}
+
+.slot-heading-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.slot-heading-row i {
+  font-size: 1.25rem;
+  color: var(--flex-red);
+}
+
+.slot-heading-row h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-ink);
+  letter-spacing: 0.3px;
+}
+
+.slot-pills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.slot-pill-btn {
+  border: 3px solid transparent;
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+  color: #FFFFFF;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.25;
+  transition: var(--transition);
+  opacity: 0.88;
+}
+
+.slot-pill-btn.dark-slot {
+  background: #333333;
+}
+
+.slot-pill-btn.red-slot {
+  background: #B91C1C;
+}
+
+.slot-pill-btn:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.slot-pill-btn.active {
+  opacity: 1;
+  border-color: #FFB703;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.slot-main {
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.slot-sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  opacity: 0.92;
+}
+
+.slot-guarantee-note {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text-ink);
+}
+
+/* 14-Day Rotation-Free USP Showcase Button Banner */
+.no-repeat-usp-banner {
+  width: 100%;
+  margin: 0 auto 2.3rem;
+  background: #FFF9F8;
+  border: 3px solid #C81E1E;
+  border-radius: 20px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 7px 0 #C81E1E;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.no-repeat-usp-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+  min-width: 220px;
+}
+
+.no-repeat-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #C81E1E;
+  color: #FFFFFF;
+  border: 2.5px solid #18181B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.no-repeat-usp-tag {
+  display: inline-block;
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1.5px solid #F59E0B;
+  border-radius: 50px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  padding: 2px 10px;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.no-repeat-usp-title {
+  font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: #18181B;
+  line-height: 1.2;
+}
+
+.no-repeat-usp-desc {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #475569;
+  margin-top: 0.2rem;
+}
+
+.btn-view-14day-menu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: #18181B;
+  color: #FFB703;
+  border: 2px solid #18181B;
+  border-radius: 50px;
+  padding: 0.85rem 1.45rem;
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(24, 24, 27, 0.22);
+  transition: var(--transition);
+}
+
+.btn-view-14day-menu:hover {
+  background: #C81E1E;
+  border-color: #C81E1E;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .no-repeat-usp-banner {
+    padding: 1.1rem;
+  }
+  .no-repeat-usp-left {
+    min-width: 0;
+    width: 100%;
+    align-items: flex-start;
+  }
+  .btn-view-14day-menu {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE ENGINE
+   ========================================================================== */
+@media (max-width: 992px) {
+  .poster-plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    gap: 2.3rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .poster-plan-card.featured-plan {
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .dinner-plan-wrapper {
+    padding: 0 1rem;
+    margin: 1.1rem auto 3rem;
+  }
+
+  .poster-logo-text {
+    font-size: 2rem !important;
+  }
+
+  .poster-main-heading {
+    font-size: 2rem;
+  }
+
+  .poster-tagline {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .zoro-way-usp-box {
+    padding: 1.45rem 0.75rem 1rem;
+  }
+
+  .usp-box-title {
+    font-size: 0.92rem;
+  }
+
+  .usp-circle-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+  }
+
+  .usp-label {
+    font-size: 0.78rem;
+  }
+
+  .plan-top-tab {
+    padding: 10px 12px;
+    font-size: 0.7rem;
+  }
+
+  .flex-tab {
+    padding-right: 66px;
+  }
+
+  .flex-mascot-stamp {
+    width: 50px;
+    height: 50px;
+    top: -28px;
+    right: 12px;
+  }
+
+  .plan-card-inner {
+    padding: 1.15rem 1rem 1.25rem;
+  }
+
+  .ticket-perforation {
+    margin: 0.1rem -1rem;
+  }
+
+  .plan-title {
+    font-size: 1.68rem;
+  }
+
+  .plan-amount {
+    font-size: 2rem;
+  }
+
+  .bento-quad-item,
+  .bento-mini-box strong {
+    font-size: 0.78rem;
+  }
+
+  .plan-clear-highlights li {
+    font-size: 0.78rem;
+    padding: 0.48rem 0.65rem;
+  }
+
+  .slot-pills-container {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .delivery-slot-showcase {
+    padding: 1.25rem 1rem;
+  }
+}
