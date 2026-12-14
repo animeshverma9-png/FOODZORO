@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14-Day Rotation-Free Menu Calendar - FOODZORO</title>
+  <meta name="description" content="Explore FoodZoro's 14-day rotation-free dinner menu calendar. 14 distinct Sabzis and 14 distinct Dals designed for a disciplined, homestyle evening routine." />
+  <meta name="theme-color" content="#C81E1E" />
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+  <meta property="og:title" content="14-Day Rotation-Free Menu Calendar - FOODZORO" />
+  <meta property="og:description" content="Zero repeats for 14 straight days—daily changing Dal &amp; Sabzi with constant homestyle staples." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/main.css?v=20261214" />
+  <link rel="stylesheet" href="css/poster-theme.css?v=20261214" />
+  <link rel="stylesheet" href="css/menu-calendar.css?v=20261214o" />
+</head>
+<body>
+
+  <!-- Top Announcement Strip -->
+  <div class="announcement-strip-black">
+    <div class="ticker-wrapper">
+      <div class="ticker-track">
+        <div class="ticker-element"><i class="fa-solid fa-calendar-check" style="color: #FFB703;"></i> 14-Day Zero-Repeat Menu Calendar</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-utensils" style="color: #22C55E;"></i> Daily Change: Dal &amp; Sabzi &bull; Rest Constant</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-house-chimney" style="color: #FFB703;"></i> Discipline of Eating at Home</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-leaf" style="color: #22C55E;"></i> 100% Pure Veg Kitchen</div>
+
+        <div class="ticker-element"><i class="fa-solid fa-calendar-check" style="color: #FFB703;"></i> 14-Day Zero-Repeat Menu Calendar</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-utensils" style="color: #22C55E;"></i> Daily Change: Dal &amp; Sabzi &bull; Rest Constant</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-house-chimney" style="color: #FFB703;"></i> Discipline of Eating at Home</div>
+        <div class="ticker-separator">|</div>
+        <div class="ticker-element"><i class="fa-solid fa-leaf" style="color: #22C55E;"></i> 100% Pure Veg Kitchen</div>
+      </div>
+    </div>
+    <div class="bulk-food-badge">
+      <i class="fa-solid fa-calendar-days"></i> 14 DAYS NO-REPEAT
+    </div>
+  </div>
+
+  <!-- Sticky Poster Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="brand-logo zoro-crest-brand" aria-label="FoodZoro Home">
+          <div class="logo-crest-wrapper">
+            <picture>
+              <source srcset="images/logo.jpeg" type="image/jpeg">
+              <source srcset="images/logo.jpg" type="image/jpeg">
+              <source srcset="images/logo.png" type="image/png">
+              <img src="images/logo.jpeg" onerror="this.onerror=null; this.src='images/logo.jpg';" alt="FoodZoro Mascot Logo" class="brand-crest-img" />
+            </picture>
+          </div>
+          <div class="brand-title-wrap">
+            <span class="brand-brush-title">
+              <span class="text-brush-black">FOOD</span><span class="text-brush-red">Z</span><span class="text-brush-black">ORO</span>
+            </span>
+            <span class="brand-tagline">LOVE IT &bull; ZORO IT</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="nav-center-pill">
+        <a href="index.html" class="nav-pill-btn"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="packages.html" class="nav-pill-btn"><i class="fa-solid fa-bowl-food"></i> Dinner Plans</a>
+        <a href="menu-calendar.html" class="nav-pill-btn active"><i class="fa-solid fa-calendar-days"></i> 14-Day Menu</a>
+        <a href="usp.html" class="nav-pill-btn"><i class="fa-solid fa-award"></i> Our USP</a>
+      </nav>
+
+      <div class="nav-right-actions">
+        <a
+          href="https://wa.me/919810788986?text=Hi%20FoodZoro!%20I%20checked%20the%2014-Day%20No-Repeat%20Menu%20and%20want%20to%20start%20a%20dinner%20plan."
+          target="_blank"
+          class="btn-zoro-chat"
+          title="Chat directly with our Zoros"
+        >
+          <div class="chat-icon-orb"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="chat-text-meta">
+            <span class="chat-badge-tag">⚡ INSTANT HELP</span>
+            <span class="chat-headline">Chat with Zoros</span>
+          </div>
+          <div class="chat-arrow-badge"><i class="fa-solid fa-arrow-right"></i></div>
+        </a>
+
+        <a href="packages.html" class="cart-icon-btn" title="Choose Dinner Plan" aria-label="Choose Dinner Plan">
+          <i class="fa-solid fa-bowl-food"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="calendar-page-wrapper">
+
+    <!-- Poster Header Section -->
+    <section class="poster-header-section">
+      <h1 class="poster-main-heading">14-DAY ROTATION-FREE MENU</h1>
+      <p class="poster-tagline">14 Days No-Repeat Policy &bull; Daily Changing Dal &amp; Sabzi &bull; Rest Homestyle Staples Constant</p>
+
+      <!-- USP Circles -->
+      <div class="zoro-way-usp-box">
+        <span class="usp-box-title">OUR NO-REPEAT PROMISE</span>
+        <div class="usp-items-row">
+          <div class="usp-item">
+            <div class="usp-circle-icon calendar">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <span class="usp-label">14 Distinct<br>Sabzis &amp; Dals</span>
+          </div>
+
+          <div class="usp-item">
+            <div class="usp-circle-icon feather">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <span class="usp-label">Effortless<br>Daily Routine</span>
+          </div>
+
+          <div class="usp-item">
+            <div class="usp-circle-icon leaf">
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <span class="usp-label">Discipline of<br>Home Eating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Routine & Standard-of-Living Pitch -->
+    <section class="routine-pitch-section">
+      <div class="routine-pitch-banner">
+        <div class="routine-pitch-lead">
+          <h2>Craving <span class="pitch-highlight-home">Ghar Ka Khana</span>, <span class="pitch-highlight-junk">Settling for Junk?</span></h2>
+          <p class="pitch-sub-kicker">Why restaurant food fails your daily routine—and how home-style discipline fixes it.</p>
+
+          <div class="problem-solution-grid">
+            <div class="ps-box problem">
+              <div class="ps-box-strip">
+                <span><i class="fa-solid fa-triangle-exclamation"></i> The Problem</span>
+                <span class="ps-strip-badge">Heavy Gravies</span>
+              </div>
+              <div class="ps-box-inner">
+                <p>Restaurant gravies taste great on Day 1, feel heavy by Day 3, and wreck your gut by Day 7.</p>
+                <div class="junk-timeline">
+                  <div class="junk-step">
+                    <span class="junk-step-day">Day 1</span>
+                    <span class="junk-step-feel">
+                      <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Face%20savoring%20food/3D/face_savoring_food_3d.png" data-fallback="😋" onerror="this.replaceWith(document.createTextNode(this.dataset.fallback))" alt="" class="emoji-3d-inline" />
+                      Tastes Great
+                    </span>
+                  </div>
+                  <div class="junk-step heavy">
+                    <span class="junk-step-day">Day 3</span>
+                    <span class="junk-step-feel">
+                      <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Face%20with%20spiral%20eyes/3D/face_with_spiral_eyes_3d.png" data-fallback="😵‍💫" onerror="this.replaceWith(document.createTextNode(this.dataset.fallback))" alt="" class="emoji-3d-inline" />
+                      Feels Heavy
+                    </span>
+                  </div>
+                  <div class="junk-step wreck">
+                    <span class="junk-step-day">Day 7</span>
+                    <span class="junk-step-feel">
+                      <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Nauseated%20face/3D/nauseated_face_3d.png" data-fallback="🤢" onerror="this.replaceWith(document.createTextNode(this.dataset.fallback))" alt="" class="emoji-3d-inline" />
+                      Wrecks Gut
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ps-vs-badge" aria-hidden="true">VS</div>
+
+            <div class="ps-box solution">
+              <div class="ps-box-strip">
+                <span><i class="fa-solid fa-circle-check"></i> The Solution</span>
+                <span class="ps-strip-badge">Home Discipline</span>
+              </div>
+              <div class="ps-box-inner">
+                <p>Light, balanced, everyday Dal and Sabzi cooked with home-style discipline—so you can eat clean every night without sacrificing taste.</p>
+                <div class="solution-chips-row">
+                  <span class="solution-chip"><i class="fa-solid fa-feather"></i> Light on Stomach</span>
+                  <span class="solution-chip"><i class="fa-solid fa-bowl-food"></i> Everyday Dal &amp; Sabzi</span>
+                  <span class="solution-chip"><i class="fa-solid fa-heart"></i> Clean Every Night</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="routine-pillars-grid">
+          <article class="routine-pillar-card">
+            <div class="pillar-icon-badge red"><i class="fa-solid fa-calendar-week"></i></div>
+            <h3>No More &ldquo;Aaj Kya Khayein?&rdquo;</h3>
+            <p>End the daily post-work dinner headache. Freshly prepped meals arrive in your fixed evening slot—hot, dependable, and ready to eat.</p>
+          </article>
+
+          <article class="routine-pillar-card">
+            <div class="pillar-icon-badge dark"><i class="fa-solid fa-shuffle"></i></div>
+            <h3>Zero Tiffin Boredom</h3>
+            <p>Week 1 Monday is never the same as Week 2 Monday. Enjoy 14 straight days of variety so you actually look forward to opening your tiffin.</p>
+          </article>
+
+          <article class="routine-pillar-card">
+            <div class="pillar-icon-badge orange"><i class="fa-solid fa-house-chimney"></i></div>
+            <h3>Clean Routine, Better Living</h3>
+            <p>Swap late-night junk food for warm, homestyle dinners that keep your digestion light, your evenings calm, and your lifestyle on track.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECREATED INTERACTIVE 14-DAY MENU BOARD -->
+    <section class="digital-menu-board" aria-label="14-Day Rotational Daily Meal Box Menu">
+      <!-- Poster Header Banner -->
+      <div class="dmb-header-banner">
+        <div class="dmb-brand-badge">
+          <img src="images/logo.jpeg" onerror="this.onerror=null; this.src='images/logo.jpg';" alt="FoodZoro Logo" class="dmb-logo-thumb" />
+          <div>
+            <span class="dmb-kicker"><span class="veg-dot-box" aria-hidden="true"><span></span></span> 100% PURE VEG &bull; ZERO REPEATS</span>
+            <h2 class="dmb-title">14-DAY ROTATIONAL DAILY MEAL BOX MENU</h2>
+          </div>
+        </div>
+        <a href="images/14-day-menu-poster.jpg" download="FoodZoro-14-Day-Menu.jpg" class="btn-poster-util dmb-download-btn">
+          <i class="fa-solid fa-download"></i> Save Image
+        </a>
+      </div>
+
+      <!-- Daily Included Staples Strip -->
+      <div class="dmb-staples-strip">
+        <span class="dmb-staple-item"><i class="fa-solid fa-fire-burner"></i> Daily Change: <strong>Dal &amp; Sabzi</strong></span>
+        <span class="dmb-staple-dot" aria-hidden="true">&bull;</span>
+        <span class="dmb-staple-item"><i class="fa-solid fa-bowl-rice"></i> Included Daily: <strong>Fresh Chapatis &amp; Steamed Rice</strong></span>
+      </div>
+
+      <!-- Today's Highlight + Mobile/Desktop Controls -->
+      <div class="dmb-controls-bar">
+        <div class="dmb-today-spot" id="dmbTodaySpot">
+          <span class="dmb-today-pill"><i class="fa-solid fa-bolt"></i> TODAY (<span id="dmbTodayDayName">MON</span>)</span>
+          <span class="dmb-today-text" id="dmbTodaySummary">Aloo Gobhi Adraki + Yellow Moong Dal</span>
+        </div>
+
+        <div class="dmb-controls-right">
+          <div class="week-toggle-group" role="group" aria-label="Check Week 1 or Week 2 for Today">
+            <button type="button" class="week-toggle-btn active" data-today-week="1">Wk 1 Today</button>
+            <button type="button" class="week-toggle-btn" data-today-week="2">Wk 2 Today</button>
+          </div>
+          <div class="dmb-filter-group" role="tablist" aria-label="Filter menu weeks">
+            <button type="button" class="cal-tab-btn active" data-board-filter="all" role="tab" aria-selected="true">All 14 Days</button>
+            <button type="button" class="cal-tab-btn" data-board-filter="week1" role="tab" aria-selected="false">Week 1</button>
+            <button type="button" class="cal-tab-btn" data-board-filter="week2" role="tab" aria-selected="false">Week 2</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dual-Week Poster Columns (Side-by-Side Desktop, Clean Stack/Filter Mobile) -->
+      <div class="dmb-weeks-grid" id="dmbWeeksGrid">
+
+        <!-- WEEK 1 BOARD -->
+        <div class="dmb-week-column is-week1" id="boardWeek1">
+          <div class="dmb-week-ribbon red">
+            <span><i class="fa-solid fa-calendar-week"></i> WEEK 1</span>
+            <span class="dmb-week-sub">Days 1 &ndash; 7 (Mon &ndash; Sun)</span>
+          </div>
+          <div class="dmb-col-head">
+            <span>DAY</span>
+            <span>SABZI</span>
+            <span>DAL</span>
+          </div>
+          <div class="dmb-rows-list">
+            <div class="dmb-day-row" data-day-index="1" data-week="1" data-sabzi="Aloo Gobhi Adraki" data-dal="Yellow Moong Dal">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>1</strong></span><span class="dmb-weekday-tag">Mon</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Aloo Gobhi Adraki</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Yellow Moong Dal</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="2" data-week="1" data-sabzi="Bhindi Do Pyaaza" data-dal="Arhar Dal Fry">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>2</strong></span><span class="dmb-weekday-tag">Tue</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Bhindi Do Pyaaza</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Arhar Dal Fry</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="3" data-week="1" data-sabzi="Jeera Aloo" data-dal="Punjabi Rajma">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>3</strong></span><span class="dmb-weekday-tag">Wed</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Jeera Aloo</span></div>
+              <div class="dmb-dish-cell dal is-fav"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Punjabi Rajma <em class="dmb-star-tag">★ Fav</em></span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="4" data-week="1" data-sabzi="Mix-Veg" data-dal="Masoor Dal Tadka">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>4</strong></span><span class="dmb-weekday-tag">Thu</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Mix-Veg</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Masoor Dal Tadka</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="5" data-week="1" data-sabzi="Matar Paneer" data-dal="Plain Yellow Dal">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>5</strong></span><span class="dmb-weekday-tag">Fri</span></div>
+              <div class="dmb-dish-cell sabzi is-paneer"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Matar Paneer <em class="dmb-paneer-tag">Paneer</em></span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Plain Yellow Dal</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="6" data-week="1" data-sabzi="Aloo Beans / Shimla" data-dal="Lauki Chana Dal">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>6</strong></span><span class="dmb-weekday-tag">Sat</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Aloo Beans / Shimla</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Lauki Chana Dal</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="0" data-week="1" data-sabzi="Paneer Bhurji" data-dal="Dal Makhni">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>7</strong></span><span class="dmb-weekday-tag">Sun</span></div>
+              <div class="dmb-dish-cell sabzi is-paneer"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Paneer Bhurji <em class="dmb-paneer-tag">Paneer</em></span></div>
+              <div class="dmb-dish-cell dal is-fav"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Dal Makhni <em class="dmb-star-tag">★ Special</em></span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- WEEK 2 BOARD -->
+        <div class="dmb-week-column is-week2" id="boardWeek2">
+          <div class="dmb-week-ribbon dark">
+            <span><i class="fa-solid fa-shuffle"></i> WEEK 2</span>
+            <span class="dmb-week-sub">Days 8 &ndash; 14 (Mon &ndash; Sun)</span>
+          </div>
+          <div class="dmb-col-head">
+            <span>DAY</span>
+            <span>SABZI</span>
+            <span>DAL</span>
+          </div>
+          <div class="dmb-rows-list">
+            <div class="dmb-day-row" data-day-index="1" data-week="2" data-sabzi="Aloo Methi / Palak" data-dal="Moong Masoor Mix">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>8</strong></span><span class="dmb-weekday-tag">Mon</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Aloo Methi / Palak</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Moong Masoor Mix</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="2" data-week="2" data-sabzi="Soya Nutri Masala" data-dal="Kadhi Pakora">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>9</strong></span><span class="dmb-weekday-tag">Tue</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Soya Nutri Masala</span></div>
+              <div class="dmb-dish-cell dal is-fav"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Kadhi Pakora <em class="dmb-star-tag">★ Classic</em></span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="3" data-week="2" data-sabzi="Baigan Bharta" data-dal="Channa Dal Fry">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>10</strong></span><span class="dmb-weekday-tag">Wed</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Baigan Bharta</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Channa Dal Fry</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="4" data-week="2" data-sabzi="Aloo Matar" data-dal="Dal Lasooni">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>11</strong></span><span class="dmb-weekday-tag">Thu</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Aloo Matar</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Dal Lasooni</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="5" data-week="2" data-sabzi="Kadhai Paneer" data-dal="Punjabi Chole">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>12</strong></span><span class="dmb-weekday-tag">Fri</span></div>
+              <div class="dmb-dish-cell sabzi is-paneer"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Kadhai Paneer <em class="dmb-paneer-tag">Paneer</em></span></div>
+              <div class="dmb-dish-cell dal is-fav"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Punjabi Chole <em class="dmb-star-tag">★ Fav</em></span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="6" data-week="2" data-sabzi="Arbi Masala" data-dal="Palak Dal">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>13</strong></span><span class="dmb-weekday-tag">Sat</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Arbi Masala</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Palak Dal</span></div>
+            </div>
+            <div class="dmb-day-row" data-day-index="0" data-week="2" data-sabzi="Tori Masala" data-dal="Dal Khichdi">
+              <div class="dmb-day-badge"><span class="dmb-day-circle">DAY<br><strong>14</strong></span><span class="dmb-weekday-tag">Sun</span></div>
+              <div class="dmb-dish-cell sabzi"><span class="dmb-mobile-lbl">Sabzi</span><span class="dmb-dish-name">Tori Masala</span></div>
+              <div class="dmb-dish-cell dal"><span class="dmb-mobile-lbl">Dal</span><span class="dmb-dish-name">Dal Khichdi</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Poster Footer Ribbon -->
+      <div class="dmb-footer-ribbon">
+        <span>Fresh Chapati &amp; Steamed Rice Included Daily</span>
+        <span class="dmb-pure-veg-pill"><span class="veg-dot-box" aria-hidden="true"><span></span></span> 100% Pure Veg</span>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="calendar-cta-card">
+      <h2>Ready to Lock In Your 14-Day Dinner Routine?</h2>
+      <p>
+        Pick <strong>Zoro Saver</strong>, <strong>Zoro Flex (Flat ₹500 OFF — ₹2,799/Mo)</strong>, or <strong>Zoro Fuel</strong> and let FoodZoro take care of dinner every single evening.
+      </p>
+      <div class="calendar-cta-actions">
+        <a href="packages.html" class="gateway-cta-pill primary-pill" style="width:auto; padding:0.88rem 1.7rem; text-decoration:none;">
+          <span>Choose Your Dinner Plan</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="https://wa.me/919810788986?text=Hi%20FoodZoro!%20I%20want%20to%20book%20a%20Trial%20Zoro%20Box%20%40%20%E2%82%B9199%20(2%20consecutive%20dinners)." target="_blank" style="padding:0.85rem 1.4rem; border:2px solid #2B2B2B; border-radius:50px; background:#FFFFFF; color:#18181B; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; gap:0.5rem;">
+          <i class="fa-brands fa-whatsapp" style="color:#16A34A;"></i>
+          <span>Book 2-Day Trial @ ₹199</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Poster Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand-info">
+        <a href="index.html" class="brand-logo zoro-crest-brand footer-logo">
+          <div class="logo-crest-wrapper" style="width: 44px; height: 44px;">
+            <picture>
+              <source srcset="images/logo.jpeg" type="image/jpeg">
+              <source srcset="images/logo.jpg" type="image/jpeg">
+              <source srcset="images/logo.png" type="image/png">
+              <img src="images/logo.jpeg" onerror="this.onerror=null; this.src='images/logo.jpg';" alt="FoodZoro Mascot Logo" class="brand-crest-img" />
+            </picture>
+          </div>
+          <div class="brand-title-wrap">
+            <span class="brand-brush-title" style="color: #FFF; font-size: 1.5rem;">
+              <span style="color: #FFF;">FOOD</span><span class="text-brush-red">Z</span><span style="color: #FFF;">ORO</span>
+            </span>
+            <span class="brand-tagline" style="color: #FFB703;">LOVE IT &bull; ZORO IT</span>
+          </div>
+        </a>
+        <p class="footer-text">14-Day Zero-Repeat Guarantee &bull; 100% Pure Veg homestyle meals for a disciplined daily routine.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://wa.me/919810788986" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="col-title">Dinner Plans</h4>
+        <ul class="footer-menu">
+          <li><a href="packages.html">Zoro Saver (₹2,199 &bull; 30 Days)</a></li>
+          <li><a href="packages.html">Zoro Flex (₹2,799 &bull; 40 Days &bull; ₹500 OFF)</a></li>
+          <li><a href="packages.html">Zoro Fuel (₹4,199 &bull; 40 Days)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="col-title">Quick Links</h4>
+        <ul class="footer-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Choose Dinner Plan</a></li>
+          <li><a href="menu-calendar.html">14-Day Menu Calendar</a></li>
+          <li><a href="usp.html">Our USP</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="col-title">Contact &amp; Support</h4>
+        <p class="contact-line"><i class="fa-solid fa-phone"></i> +91 98107 88986</p>
+        <p class="contact-line"><i class="fa-solid fa-envelope"></i> support@foodzoro.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 FOODZORO. 14-Day Zero-Repeat Pure Veg Dinner Plans.</p>
+    </div>
+  </footer>
+
+  <script src="js/zoro-motion.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const dayNames = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+      const todayIndex = new Date().getDay();
+      let activeTodayWeek = '1';
+
+      const todayDayNameEl = document.getElementById('dmbTodayDayName');
+      const todaySummaryEl = document.getElementById('dmbTodaySummary');
+      const rows = Array.from(document.querySelectorAll('.dmb-day-row'));
+      const todayWeekBtns = document.querySelectorAll('[data-today-week]');
+      const filterBtns = document.querySelectorAll('[data-board-filter]');
+      const boardWeek1 = document.getElementById('boardWeek1');
+      const boardWeek2 = document.getElementById('boardWeek2');
+      const weeksGrid = document.getElementById('dmbWeeksGrid');
+
+      if (todayDayNameEl) todayDayNameEl.textContent = dayNames[todayIndex];
+
+      function updateTodayHighlight() {
+        rows.forEach((row) => {
+          const isMatch =
+            row.getAttribute('data-day-index') === String(todayIndex) &&
+            row.getAttribute('data-week') === activeTodayWeek;
+          row.classList.toggle('is-today-row', isMatch);
+          if (isMatch && todaySummaryEl) {
+            const sabzi = row.getAttribute('data-sabzi') || '';
+            const dal = row.getAttribute('data-dal') || '';
+            todaySummaryEl.textContent = `${sabzi} + ${dal}`;
+          }
+        });
+      }
+
+      todayWeekBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeTodayWeek = btn.getAttribute('data-today-week') || '1';
+          todayWeekBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          updateTodayHighlight();
+        });
+      });
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.getAttribute('data-board-filter');
+          filterBtns.forEach((b) => {
+            const isActive = b === btn;
+            b.classList.toggle('active', isActive);
+            b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
+          if (boardWeek1) boardWeek1.classList.toggle('is-hidden', mode === 'week2');
+          if (boardWeek2) boardWeek2.classList.toggle('is-hidden', mode === 'week1');
+          if (weeksGrid) weeksGrid.classList.toggle('is-single-week', mode !== 'all');
+        });
+      });
+
+      updateTodayHighlight();
+    });
+  </script>
+</body>
+</html>
